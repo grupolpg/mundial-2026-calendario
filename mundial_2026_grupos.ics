@@ -1,0 +1,667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChatGPT//Mundial 2026//ES
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mundial FIFA 2026 - Fase de Grupos
+X-WR-TIMEZONE:America/El_Salvador
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/El_Salvador
+X-LIC-LOCATION:America/El_Salvador
+BEGIN:STANDARD
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:match-1@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260611T140000
+DTEND;TZID=America/El_Salvador:20260611T160000
+SUMMARY:México vs. Sudáfrica
+DESCRIPTION:Grupo: A\nEquipos: México vs Sudáfrica\nEstadio: Estadio Azteca\nPaís: México
+LOCATION:Estadio Azteca, México City, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-2@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260611T210000
+DTEND;TZID=America/El_Salvador:20260611T230000
+SUMMARY:Corea del Sur vs. UEFA D
+DESCRIPTION:Grupo: A\nEquipos: Corea del Sur vs UEFA D\nEstadio: Estadio Akron\nPaís: México
+LOCATION:Estadio Akron, Guadalajara, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-3@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260612T140000
+DTEND;TZID=America/El_Salvador:20260612T160000
+SUMMARY:Canadá vs. UEFA A
+DESCRIPTION:Grupo: B\nEquipos: Canadá vs UEFA A\nEstadio: BMO Field\nPaís: Canadá
+LOCATION:BMO Field, Toronto, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-4@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260612T200000
+DTEND;TZID=America/El_Salvador:20260612T220000
+SUMMARY:Estados Unidos vs. Paraguay
+DESCRIPTION:Grupo: D\nEquipos: Estados Unidos vs Paraguay\nEstadio: SoFi Stadium\nPaís: Estados Unidos
+LOCATION:SoFi Stadium, Los Angeles, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-5@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260613T140000
+DTEND;TZID=America/El_Salvador:20260613T160000
+SUMMARY:Catar vs. Suiza
+DESCRIPTION:Grupo: B\nEquipos: Catar vs Suiza\nEstadio: Levi's Stadium\nPaís: Estados Unidos
+LOCATION:Levi's Stadium, San Francisco Bay Area, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-6@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260613T170000
+DTEND;TZID=America/El_Salvador:20260613T190000
+SUMMARY:Brasil vs. Marruecos
+DESCRIPTION:Grupo: C\nEquipos: Brasil vs Marruecos\nEstadio: MetLife Stadium\nPaís: Estados Unidos
+LOCATION:MetLife Stadium, New York/New Jersey, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-7@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260613T200000
+DTEND;TZID=America/El_Salvador:20260613T220000
+SUMMARY:Haití vs. Escocia
+DESCRIPTION:Grupo: C\nEquipos: Haití vs Escocia\nEstadio: Gillette Stadium\nPaís: Estados Unidos
+LOCATION:Gillette Stadium, Boston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-8@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260613T230000
+DTEND;TZID=America/El_Salvador:20260614T010000
+SUMMARY:Australia vs. UEFA C
+DESCRIPTION:Grupo: D\nEquipos: Australia vs UEFA C\nEstadio: BC Place\nPaís: Canadá
+LOCATION:BC Place, Vancouver, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-9@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260614T140000
+DTEND;TZID=America/El_Salvador:20260614T160000
+SUMMARY:Alemania vs. Curazao
+DESCRIPTION:Grupo: E\nEquipos: Alemania vs Curazao\nEstadio: NRG Stadium\nPaís: Estados Unidos
+LOCATION:NRG Stadium, Houston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-10@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260614T170000
+DTEND;TZID=America/El_Salvador:20260614T190000
+SUMMARY:Países Bajos vs. Japón
+DESCRIPTION:Grupo: F\nEquipos: Países Bajos vs Japón\nEstadio: AT&T Stadium\nPaís: Estados Unidos
+LOCATION:AT&T Stadium, Dallas, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-11@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260614T200000
+DTEND;TZID=America/El_Salvador:20260614T220000
+SUMMARY:Costa de Marfil vs. Ecuador
+DESCRIPTION:Grupo: E\nEquipos: Costa de Marfil vs Ecuador\nEstadio: Lincoln Financial Field\nPaís: Estados Unidos
+LOCATION:Lincoln Financial Field, Philadelphia, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-12@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260614T230000
+DTEND;TZID=America/El_Salvador:20260615T010000
+SUMMARY:UEFA B vs. Túnez
+DESCRIPTION:Grupo: F\nEquipos: UEFA B vs Túnez\nEstadio: Estadio BBVA\nPaís: México
+LOCATION:Estadio BBVA, Monterrey, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-13@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260615T110000
+DTEND;TZID=America/El_Salvador:20260615T130000
+SUMMARY:España vs. Cabo Verde
+DESCRIPTION:Grupo: H\nEquipos: España vs Cabo Verde\nEstadio: Mercedes-Benz Stadium\nPaís: Estados Unidos
+LOCATION:Mercedes-Benz Stadium, Atlanta, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-14@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260615T140000
+DTEND;TZID=America/El_Salvador:20260615T160000
+SUMMARY:Bélgica vs. Egipto
+DESCRIPTION:Grupo: G\nEquipos: Bélgica vs Egipto\nEstadio: Lumen Field\nPaís: Estados Unidos
+LOCATION:Lumen Field, Seattle, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-15@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260615T170000
+DTEND;TZID=America/El_Salvador:20260615T190000
+SUMMARY:Arabia Saudíta vs. Uruguay
+DESCRIPTION:Grupo: H\nEquipos: Arabia Saudíta vs Uruguay\nEstadio: Hard Rock Stadium\nPaís: Estados Unidos
+LOCATION:Hard Rock Stadium, Miami, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-16@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260615T200000
+DTEND;TZID=America/El_Salvador:20260615T220000
+SUMMARY:Irán vs. Nueva Zelanda
+DESCRIPTION:Grupo: G\nEquipos: Irán vs Nueva Zelanda\nEstadio: SoFi Stadium\nPaís: Estados Unidos
+LOCATION:SoFi Stadium, Los Angeles, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-17@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260616T140000
+DTEND;TZID=America/El_Salvador:20260616T160000
+SUMMARY:Francia vs. Senegal
+DESCRIPTION:Grupo: I\nEquipos: Francia vs Senegal\nEstadio: MetLife Stadium\nPaís: Estados Unidos
+LOCATION:MetLife Stadium, New York/New Jersey, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-18@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260616T170000
+DTEND;TZID=America/El_Salvador:20260616T190000
+SUMMARY:Playoff 2 vs. Noruega
+DESCRIPTION:Grupo: I\nEquipos: Playoff 2 vs Noruega\nEstadio: Gillette Stadium\nPaís: Estados Unidos
+LOCATION:Gillette Stadium, Boston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-19@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260616T200000
+DTEND;TZID=America/El_Salvador:20260616T220000
+SUMMARY:Argentina vs. Argelia
+DESCRIPTION:Grupo: J\nEquipos: Argentina vs Argelia\nEstadio: Arrowhead Stadium\nPaís: Estados Unidos
+LOCATION:Arrowhead Stadium, Kansas City, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-20@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260616T230000
+DTEND;TZID=America/El_Salvador:20260617T010000
+SUMMARY:Austria vs. Jordania
+DESCRIPTION:Grupo: J\nEquipos: Austria vs Jordania\nEstadio: Levi's Stadium\nPaís: Estados Unidos
+LOCATION:Levi's Stadium, San Francisco Bay Area, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-21@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260617T140000
+DTEND;TZID=America/El_Salvador:20260617T160000
+SUMMARY:Portugal vs. Playoff 1
+DESCRIPTION:Grupo: K\nEquipos: Portugal vs Playoff 1\nEstadio: NRG Stadium\nPaís: Estados Unidos
+LOCATION:NRG Stadium, Houston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-22@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260617T170000
+DTEND;TZID=America/El_Salvador:20260617T190000
+SUMMARY:Inglaterra vs. Croacia
+DESCRIPTION:Grupo: L\nEquipos: Inglaterra vs Croacia\nEstadio: AT&T Stadium\nPaís: Estados Unidos
+LOCATION:AT&T Stadium, Dallas, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-23@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260617T200000
+DTEND;TZID=America/El_Salvador:20260617T220000
+SUMMARY:Ghana vs. Panamá
+DESCRIPTION:Grupo: L\nEquipos: Ghana vs Panamá\nEstadio: BMO Field\nPaís: Canadá
+LOCATION:BMO Field, Toronto, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-24@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260617T230000
+DTEND;TZID=America/El_Salvador:20260618T010000
+SUMMARY:Uzbekistán vs. Colombia
+DESCRIPTION:Grupo: K\nEquipos: Uzbekistán vs Colombia\nEstadio: Estadio Azteca\nPaís: México
+LOCATION:Estadio Azteca, México City, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-25@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260618T140000
+DTEND;TZID=America/El_Salvador:20260618T160000
+SUMMARY:UEFA D vs. Sudáfrica
+DESCRIPTION:Grupo: A\nEquipos: UEFA D vs Sudáfrica\nEstadio: Mercedes-Benz Stadium\nPaís: Estados Unidos
+LOCATION:Mercedes-Benz Stadium, Atlanta, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-26@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260618T170000
+DTEND;TZID=America/El_Salvador:20260618T190000
+SUMMARY:Suiza vs. UEFA A
+DESCRIPTION:Grupo: B\nEquipos: Suiza vs UEFA A\nEstadio: SoFi Stadium\nPaís: Estados Unidos
+LOCATION:SoFi Stadium, Los Angeles, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-27@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260618T200000
+DTEND;TZID=America/El_Salvador:20260618T220000
+SUMMARY:Canadá vs. Catar
+DESCRIPTION:Grupo: B\nEquipos: Canadá vs Catar\nEstadio: BC Place\nPaís: Canadá
+LOCATION:BC Place, Vancouver, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-28@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260618T230000
+DTEND;TZID=America/El_Salvador:20260619T010000
+SUMMARY:México vs. Corea del Sur
+DESCRIPTION:Grupo: A\nEquipos: México vs Corea del Sur\nEstadio: Estadio Akron\nPaís: México
+LOCATION:Estadio Akron, Guadalajara, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-29@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260619T140000
+DTEND;TZID=America/El_Salvador:20260619T160000
+SUMMARY:Estados Unidos vs. Australia
+DESCRIPTION:Grupo: D\nEquipos: Estados Unidos vs Australia\nEstadio: Lumen Field\nPaís: Estados Unidos
+LOCATION:Lumen Field, Seattle, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-30@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260619T170000
+DTEND;TZID=America/El_Salvador:20260619T190000
+SUMMARY:Escocia vs. Marruecos
+DESCRIPTION:Grupo: C\nEquipos: Escocia vs Marruecos\nEstadio: Gillette Stadium\nPaís: Estados Unidos
+LOCATION:Gillette Stadium, Boston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-31@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260619T200000
+DTEND;TZID=America/El_Salvador:20260619T220000
+SUMMARY:Brasil vs. Haití
+DESCRIPTION:Grupo: C\nEquipos: Brasil vs Haití\nEstadio: Lincoln Financial Field\nPaís: Estados Unidos
+LOCATION:Lincoln Financial Field, Philadelphia, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-32@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260619T230000
+DTEND;TZID=America/El_Salvador:20260620T010000
+SUMMARY:UEFA C vs. Paraguay
+DESCRIPTION:Grupo: D\nEquipos: UEFA C vs Paraguay\nEstadio: Levi's Stadium\nPaís: Estados Unidos
+LOCATION:Levi's Stadium, San Francisco Bay Area, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-33@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260620T140000
+DTEND;TZID=America/El_Salvador:20260620T160000
+SUMMARY:Países Bajos vs. UEFA B
+DESCRIPTION:Grupo: F\nEquipos: Países Bajos vs UEFA B\nEstadio: NRG Stadium\nPaís: Estados Unidos
+LOCATION:NRG Stadium, Houston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-34@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260620T170000
+DTEND;TZID=America/El_Salvador:20260620T190000
+SUMMARY:Alemania vs. Costa de Marfil
+DESCRIPTION:Grupo: E\nEquipos: Alemania vs Costa de Marfil\nEstadio: BMO Field\nPaís: Canadá
+LOCATION:BMO Field, Toronto, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-35@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260620T200000
+DTEND;TZID=America/El_Salvador:20260620T220000
+SUMMARY:Ecuador vs. Curazao
+DESCRIPTION:Grupo: E\nEquipos: Ecuador vs Curazao\nEstadio: Arrowhead Stadium\nPaís: Estados Unidos
+LOCATION:Arrowhead Stadium, Kansas City, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-36@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260620T230000
+DTEND;TZID=America/El_Salvador:20260621T010000
+SUMMARY:Túnez vs. Japón
+DESCRIPTION:Grupo: F\nEquipos: Túnez vs Japón\nEstadio: Estadio BBVA\nPaís: México
+LOCATION:Estadio BBVA, Monterrey, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-37@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260621T140000
+DTEND;TZID=America/El_Salvador:20260621T160000
+SUMMARY:España vs. Arabia Saudíta
+DESCRIPTION:Grupo: H\nEquipos: España vs Arabia Saudíta\nEstadio: Mercedes-Benz Stadium\nPaís: Estados Unidos
+LOCATION:Mercedes-Benz Stadium, Atlanta, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-38@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260621T170000
+DTEND;TZID=America/El_Salvador:20260621T190000
+SUMMARY:Bélgica vs. Irán
+DESCRIPTION:Grupo: G\nEquipos: Bélgica vs Irán\nEstadio: SoFi Stadium\nPaís: Estados Unidos
+LOCATION:SoFi Stadium, Los Angeles, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-39@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260621T200000
+DTEND;TZID=America/El_Salvador:20260621T220000
+SUMMARY:Uruguay vs. Cabo Verde
+DESCRIPTION:Grupo: H\nEquipos: Uruguay vs Cabo Verde\nEstadio: Hard Rock Stadium\nPaís: Estados Unidos
+LOCATION:Hard Rock Stadium, Miami, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-40@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260621T230000
+DTEND;TZID=America/El_Salvador:20260622T010000
+SUMMARY:Nueva Zelanda vs. Egipto
+DESCRIPTION:Grupo: G\nEquipos: Nueva Zelanda vs Egipto\nEstadio: BC Place\nPaís: Canadá
+LOCATION:BC Place, Vancouver, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-41@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260622T140000
+DTEND;TZID=America/El_Salvador:20260622T160000
+SUMMARY:Argentina vs. Austria
+DESCRIPTION:Grupo: J\nEquipos: Argentina vs Austria\nEstadio: AT&T Stadium\nPaís: Estados Unidos
+LOCATION:AT&T Stadium, Dallas, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-42@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260622T170000
+DTEND;TZID=America/El_Salvador:20260622T190000
+SUMMARY:Francia vs. Playoff 2
+DESCRIPTION:Grupo: I\nEquipos: Francia vs Playoff 2\nEstadio: Lincoln Financial Field\nPaís: Estados Unidos
+LOCATION:Lincoln Financial Field, Philadelphia, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-43@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260622T200000
+DTEND;TZID=America/El_Salvador:20260622T220000
+SUMMARY:Noruega vs. Senegal
+DESCRIPTION:Grupo: I\nEquipos: Noruega vs Senegal\nEstadio: MetLife Stadium\nPaís: Estados Unidos
+LOCATION:MetLife Stadium, New York/New Jersey, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-44@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260622T230000
+DTEND;TZID=America/El_Salvador:20260623T010000
+SUMMARY:Jordania vs. Argelia
+DESCRIPTION:Grupo: J\nEquipos: Jordania vs Argelia\nEstadio: Levi's Stadium\nPaís: Estados Unidos
+LOCATION:Levi's Stadium, San Francisco Bay Area, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-45@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260623T140000
+DTEND;TZID=America/El_Salvador:20260623T160000
+SUMMARY:Portugal vs. Uzbekistán
+DESCRIPTION:Grupo: K\nEquipos: Portugal vs Uzbekistán\nEstadio: NRG Stadium\nPaís: Estados Unidos
+LOCATION:NRG Stadium, Houston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-46@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260623T170000
+DTEND;TZID=America/El_Salvador:20260623T190000
+SUMMARY:Inglaterra vs. Ghana
+DESCRIPTION:Grupo: L\nEquipos: Inglaterra vs Ghana\nEstadio: Gillette Stadium\nPaís: Estados Unidos
+LOCATION:Gillette Stadium, Boston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-47@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260623T200000
+DTEND;TZID=America/El_Salvador:20260623T220000
+SUMMARY:Panamá vs. Croacia
+DESCRIPTION:Grupo: L\nEquipos: Panamá vs Croacia\nEstadio: BMO Field\nPaís: Canadá
+LOCATION:BMO Field, Toronto, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-48@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260623T230000
+DTEND;TZID=America/El_Salvador:20260624T010000
+SUMMARY:Colombia vs. Playoff 1
+DESCRIPTION:Grupo: K\nEquipos: Colombia vs Playoff 1\nEstadio: Estadio Akron\nPaís: México
+LOCATION:Estadio Akron, Guadalajara, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-49@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260624T140000
+DTEND;TZID=America/El_Salvador:20260624T160000
+SUMMARY:Suiza vs. Canadá
+DESCRIPTION:Grupo: B\nEquipos: Suiza vs Canadá\nEstadio: BC Place\nPaís: Canadá
+LOCATION:BC Place, Vancouver, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-50@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260624T170000
+DTEND;TZID=America/El_Salvador:20260624T190000
+SUMMARY:UEFA A vs. Catar
+DESCRIPTION:Grupo: B\nEquipos: UEFA A vs Catar\nEstadio: Lumen Field\nPaís: Estados Unidos
+LOCATION:Lumen Field, Seattle, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-51@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260624T200000
+DTEND;TZID=America/El_Salvador:20260624T220000
+SUMMARY:Brasil vs. Escocia
+DESCRIPTION:Grupo: C\nEquipos: Brasil vs Escocia\nEstadio: Hard Rock Stadium\nPaís: Estados Unidos
+LOCATION:Hard Rock Stadium, Miami, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-52@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260624T230000
+DTEND;TZID=America/El_Salvador:20260625T010000
+SUMMARY:Marruecos vs. Haití
+DESCRIPTION:Grupo: C\nEquipos: Marruecos vs Haití\nEstadio: Mercedes-Benz Stadium\nPaís: Estados Unidos
+LOCATION:Mercedes-Benz Stadium, Atlanta, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-53@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260624T170000
+DTEND;TZID=America/El_Salvador:20260624T190000
+SUMMARY:UEFA D vs. México
+DESCRIPTION:Grupo: A\nEquipos: UEFA D vs México\nEstadio: Estadio Azteca\nPaís: México
+LOCATION:Estadio Azteca, México City, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-54@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260624T200000
+DTEND;TZID=America/El_Salvador:20260624T220000
+SUMMARY:Sudáfrica vs. Corea del Sur
+DESCRIPTION:Grupo: A\nEquipos: Sudáfrica vs Corea del Sur\nEstadio: Estadio BBVA\nPaís: México
+LOCATION:Estadio BBVA, Monterrey, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-55@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260625T140000
+DTEND;TZID=America/El_Salvador:20260625T160000
+SUMMARY:Curazao vs. Costa de Marfil
+DESCRIPTION:Grupo: E\nEquipos: Curazao vs Costa de Marfil\nEstadio: Lincoln Financial Field\nPaís: Estados Unidos
+LOCATION:Lincoln Financial Field, Philadelphia, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-56@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260625T170000
+DTEND;TZID=America/El_Salvador:20260625T190000
+SUMMARY:Ecuador vs. Alemania
+DESCRIPTION:Grupo: E\nEquipos: Ecuador vs Alemania\nEstadio: MetLife Stadium\nPaís: Estados Unidos
+LOCATION:MetLife Stadium, New York/New Jersey, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-57@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260625T200000
+DTEND;TZID=America/El_Salvador:20260625T220000
+SUMMARY:Japón vs. UEFA B
+DESCRIPTION:Grupo: F\nEquipos: Japón vs UEFA B\nEstadio: AT&T Stadium\nPaís: Estados Unidos
+LOCATION:AT&T Stadium, Dallas, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-58@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260625T230000
+DTEND;TZID=America/El_Salvador:20260626T010000
+SUMMARY:Túnez vs. Países Bajos
+DESCRIPTION:Grupo: F\nEquipos: Túnez vs Países Bajos\nEstadio: Arrowhead Stadium\nPaís: Estados Unidos
+LOCATION:Arrowhead Stadium, Kansas City, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-59@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260625T170000
+DTEND;TZID=America/El_Salvador:20260625T190000
+SUMMARY:UEFA C vs. Estados Unidos
+DESCRIPTION:Grupo: D\nEquipos: UEFA C vs Estados Unidos\nEstadio: SoFi Stadium\nPaís: Estados Unidos
+LOCATION:SoFi Stadium, Los Angeles, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-60@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260625T200000
+DTEND;TZID=America/El_Salvador:20260625T220000
+SUMMARY:Paraguay vs. Australia
+DESCRIPTION:Grupo: D\nEquipos: Paraguay vs Australia\nEstadio: Levi's Stadium\nPaís: Estados Unidos
+LOCATION:Levi's Stadium, San Francisco Bay Area, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-61@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260626T140000
+DTEND;TZID=America/El_Salvador:20260626T160000
+SUMMARY:Noruega vs. Francia
+DESCRIPTION:Grupo: I\nEquipos: Noruega vs Francia\nEstadio: Gillette Stadium\nPaís: Estados Unidos
+LOCATION:Gillette Stadium, Boston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-62@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260626T170000
+DTEND;TZID=America/El_Salvador:20260626T190000
+SUMMARY:Senegal vs. Playoff 2
+DESCRIPTION:Grupo: I\nEquipos: Senegal vs Playoff 2\nEstadio: BMO Field\nPaís: Canadá
+LOCATION:BMO Field, Toronto, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-63@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260626T200000
+DTEND;TZID=America/El_Salvador:20260626T220000
+SUMMARY:Cabo Verde vs. Arabia Saudíta
+DESCRIPTION:Grupo: H\nEquipos: Cabo Verde vs Arabia Saudíta\nEstadio: NRG Stadium\nPaís: Estados Unidos
+LOCATION:NRG Stadium, Houston, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-64@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260626T230000
+DTEND;TZID=America/El_Salvador:20260627T010000
+SUMMARY:Uruguay vs. España
+DESCRIPTION:Grupo: H\nEquipos: Uruguay vs España\nEstadio: Estadio Akron\nPaís: México
+LOCATION:Estadio Akron, Guadalajara, México
+END:VEVENT
+BEGIN:VEVENT
+UID:match-65@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260626T170000
+DTEND;TZID=America/El_Salvador:20260626T190000
+SUMMARY:Egipto vs. Irán
+DESCRIPTION:Grupo: G\nEquipos: Egipto vs Irán\nEstadio: Lumen Field\nPaís: Estados Unidos
+LOCATION:Lumen Field, Seattle, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-66@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260626T200000
+DTEND;TZID=America/El_Salvador:20260626T220000
+SUMMARY:Nueva Zelanda vs. Bélgica
+DESCRIPTION:Grupo: G\nEquipos: Nueva Zelanda vs Bélgica\nEstadio: BC Place\nPaís: Canadá
+LOCATION:BC Place, Vancouver, Canadá
+END:VEVENT
+BEGIN:VEVENT
+UID:match-67@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260627T140000
+DTEND;TZID=America/El_Salvador:20260627T160000
+SUMMARY:Panamá vs. Inglaterra
+DESCRIPTION:Grupo: L\nEquipos: Panamá vs Inglaterra\nEstadio: MetLife Stadium\nPaís: Estados Unidos
+LOCATION:MetLife Stadium, New York/New Jersey, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-68@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260627T170000
+DTEND;TZID=America/El_Salvador:20260627T190000
+SUMMARY:Croacia vs. Ghana
+DESCRIPTION:Grupo: L\nEquipos: Croacia vs Ghana\nEstadio: Lincoln Financial Field\nPaís: Estados Unidos
+LOCATION:Lincoln Financial Field, Philadelphia, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-69@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260627T200000
+DTEND;TZID=America/El_Salvador:20260627T220000
+SUMMARY:Colombia vs. Portugal
+DESCRIPTION:Grupo: K\nEquipos: Colombia vs Portugal\nEstadio: Hard Rock Stadium\nPaís: Estados Unidos
+LOCATION:Hard Rock Stadium, Miami, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-70@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260627T230000
+DTEND;TZID=America/El_Salvador:20260628T010000
+SUMMARY:Playoff 1 vs. Uzbekistán
+DESCRIPTION:Grupo: K\nEquipos: Playoff 1 vs Uzbekistán\nEstadio: Mercedes-Benz Stadium\nPaís: Estados Unidos
+LOCATION:Mercedes-Benz Stadium, Atlanta, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-71@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260627T170000
+DTEND;TZID=America/El_Salvador:20260627T190000
+SUMMARY:Argelia vs. Austria
+DESCRIPTION:Grupo: J\nEquipos: Argelia vs Austria\nEstadio: Arrowhead Stadium\nPaís: Estados Unidos
+LOCATION:Arrowhead Stadium, Kansas City, Estados Unidos
+END:VEVENT
+BEGIN:VEVENT
+UID:match-72@mundial2026.com
+DTSTAMP:20260317T213114Z
+DTSTART;TZID=America/El_Salvador:20260627T200000
+DTEND;TZID=America/El_Salvador:20260627T220000
+SUMMARY:Jordania vs. Argentina
+DESCRIPTION:Grupo: J\nEquipos: Jordania vs Argentina\nEstadio: AT&T Stadium\nPaís: Estados Unidos
+LOCATION:AT&T Stadium, Dallas, Estados Unidos
+END:VEVENT
+END:VCALENDAR
